@@ -1,2 +1,2 @@
 # doom
-doom emacs config 
+doom emacs config (very minimal, just started)
