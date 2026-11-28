@@ -1,0 +1,2 @@
+# doom
+doom emacs config 
